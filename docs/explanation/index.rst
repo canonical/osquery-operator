@@ -12,8 +12,6 @@ and illuminates topics related to the charm's design and security.
 .. vale Canonical.013-Spell-out-numbers-below-10 = NO
 
 .. toctree::
-    :hidden:
-    :maxdepth: 1
 
     Charm design <charm-design>
     Security <security>
