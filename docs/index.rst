@@ -111,7 +111,6 @@ Thinking about using the osquery Operator for your next project?
 
 .. toctree::
     :hidden:
-    :maxdepth: 1
 
     Tutorial <tutorial/index>
     How-to guides <how-to/index>
