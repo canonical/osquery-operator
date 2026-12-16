@@ -19,8 +19,6 @@ principal application, and confirming that osquery is installed and running.
 .. vale Canonical.013-Spell-out-numbers-below-10 = NO
 
 .. toctree::
-    :hidden:
-    :maxdepth: 1
 
     Deploy the charm for the first time <basic-deployment>
 
@@ -31,7 +29,5 @@ Once you have a basic deployment, learn how to connect the agent to an osquery
 controller and supply its enrollment secret through a Juju secret.
 
 .. toctree::
-    :hidden:
-    :maxdepth: 1
 
     Connect to a controller <advanced-deployment>
